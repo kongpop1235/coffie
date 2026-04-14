@@ -1,0 +1,9 @@
+# Godot
+.import/
+export/
+*.import
+.godot/
+/.mono/
+# Godot 4+ specific ignores
+.godot/
+/android/
